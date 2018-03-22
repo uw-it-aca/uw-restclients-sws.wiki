@@ -1,2 +1,4 @@
 Published at: 
-https://pypi.python.org/pypi?%3Aaction=pkg_edit&name=UW-RestClients-SWS
+
+
+https://pypi.org/project/UW-RestClients-SWS/
